@@ -1,0 +1,207 @@
+/* Box Model Hack */
+* {
+  box-sizing: border-box;
+}
+
+/* Clear fix hack */
+.clearfix:after {
+  content: ".";
+  display: block;
+  clear: both;
+  visibility: hidden;
+  line-height: 0;
+  height: 0;
+}
+
+.clear {
+  clear: both;
+}
+
+/******************************************
+/* BASE STYLES
+/*******************************************/
+
+body {
+  font-family: "Alan Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+/******************************************
+/* LAYOUT
+/*******************************************/
+header {
+  background-color: #708090;
+}
+
+nav * {
+  float: left;
+  width: 33.33%;
+  display: block;
+  color: white;
+  text-align: center;
+}
+
+.row-1,
+.row-2,
+.row-3,
+.row-4 {
+  float: left;
+  width: 100%;
+  height: 600px;
+  padding-top: 150px;
+  display: block;
+  text-align: center;
+  margin: 0;
+}
+
+.row-3 section {
+  float: left;
+  width: 50%;
+  padding: 15px;
+}
+
+footer {
+  float: left;
+  width: 100%;
+  background-color: #101c27;
+  color: white;
+  padding: 30px;
+}
+
+footer>section:nth-of-type(1),
+footer>section:nth-of-type(2) {
+  float: left;
+  display: block;
+  width: 50%;
+  padding-top: 15px;
+}
+
+footer>section:nth-of-type(3) {
+  float: left;
+  display: block;
+  width: 100%;
+}
+
+footer ul {
+  float: left;
+  width: 70%;
+}
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
+
+.row-1 {
+  background-color: #708090;
+  color: white;
+}
+
+.row-1>h1,
+.row-2>h1 {
+  font-size: 60px;
+}
+
+.row-1>p {
+  font-size: 25px;
+  width: 65%;
+  margin-left: 350px;
+}
+
+.material-symbols-outlined {
+  padding: 5px;
+}
+
+.row-2 {
+  color: #101c27;
+}
+
+.row-2>p {
+  font-size: 25px;
+  width: 70%;
+  margin-left: 250px;
+}
+
+.row-3 {
+  background-color: #b8babb;
+  color: #101c27;
+}
+
+.row-3 h3 {
+  font-size: 30px;
+  font-weight: lighter;
+}
+
+.row-3 p {
+  width: 450px;
+  margin-left: 240px;
+}
+
+.row-4 h1 {
+  font-size: 45px;
+  color: #101c27;
+}
+
+.row-4 p {
+  width: 65%;
+  margin-left: 300px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  width: 100px;
+}
+
+nav>button {
+  width: 100px;
+  height: 35px;
+  margin-left: 300px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: none;
+  color: #4a6279;
+}
+
+.rectangle {
+  height: 150px;
+  width: 300px;
+  background-color: #101c27;
+  margin-left: 310px;
+}
+
+.address-info * {
+  padding-left: 600px;
+}
+
+footer>section * {
+  text-align: left;
+}
+
+footer>section h5 {
+  text-align: left;
+  padding: 0;
+  margin-top: 10px;
+}
+
+footer>section ul {
+  padding: 0;
+  margin: 0;
+}
+
+footer>section li {
+  width: 60px;
+}
+
+.page-mark p {
+  float: left;
+  width: 50%;
+}
+
+.page-mark>p:nth-of-type(2) {
+  text-align: right;
+}
+
+.page-mark {
+  border-top: 1px solid whitesmoke;
+}
